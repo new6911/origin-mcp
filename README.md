@@ -1,5 +1,9 @@
 # origin-mcp
 
+<p align="center">
+  <b>English</b> · <a href="README.zh-CN.md">中文</a>
+</p>
+
 Clean-room, publication-grade **Origin / OriginPro (2026/2027) MCP server** and **Windows embedded single-toggle bridge App (`Origin MCP Bridge`)**, engineered for deterministic scientific plotting in both **Native Windows (Win-to-Win)** and **WSL-to-Windows (WSL-to-Win)** setups.
 
 ---
